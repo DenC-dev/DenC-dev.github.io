@@ -18,6 +18,9 @@ h3{margin:0;font-size:18px;line-height:1.4}
 h4{margin:32px 0 10px;font-size:18px;line-height:1.4}
 .row{display:flex;flex-wrap:wrap;gap:0 10px;color:#6b6b6b;margin:0}
 .entry{margin:0 0 40px}
+.contents{margin:0;padding-left:22px}
+.links{margin:0 0 10px;font-size:16px;color:#6b6b6b}
+:target{scroll-margin-top:24px}
 .meta{margin:2px 0 14px;font-size:16px;color:#5c5c5c}
 ul,ol{margin:0 0 16px;padding-left:22px}
 li{margin:0 0 6px}
@@ -43,19 +46,16 @@ footer{margin-top:64px;font-size:14px;color:#6b6b6b}
 
 <p>This is my portfolio for ENC 2135: Research, Genre, and Context at Florida State, taught by Lucas Blue Howze in fall 2026. Everything in it comes out of one research question about Russia and the Sahel, which I wrote up as an essay, a policy brief, an Instagram carousel, and an op-ed. The main piece is a revised version of the essay. After that there is some homework that shows how my process changed, the Project 2 campaign, and my reflection.</p>
 
-<p class="row">
-<a href="#essay">Revised essay</a>
-<span aria-hidden="true">/</span>
-<a href="#homework">Homework</a>
-<span aria-hidden="true">/</span>
-<a href="#project-2">Project 2</a>
-<span aria-hidden="true">/</span>
-<a href="#reflection">Reflection</a>
-</p>
+<ul class="contents">
+<li><a href="#essay">Revised essay</a> (<a href="#changes">what I changed</a> / <a href="#references">references</a>)</li>
+<li><a href="#homework">Homework</a>: <a href="#outline">draft 1 and outline</a> / <a href="#bibliography">annotated bibliography</a> / <a href="#proposal">Project 2 proposal</a></li>
+<li><a href="#project-2">Project 2</a>: <a href="#brief">policy brief</a> / <a href="#carousel">Instagram carousel</a> / <a href="#op-ed">op-ed</a></li>
+<li><a href="#reflection">Reflection</a></li>
+</ul>
 
 <h2 id="essay">Revised essay</h2>
 
-<p>I first turned this essay in on October 4 and revised it in December for this portfolio. Here is what changed from the October version:</p>
+<p id="changes">I first turned this essay in on October 4 and revised it in December for this portfolio. Here is what changed from the October version:</p>
 <ul>
 <li>In October I didn’t define regime security and human security until the twelfth paragraph. Now both are defined in the intro, and the thesis also makes a comparison with neighboring countries.</li>
 <li>I cut four background paragraphs down to two and added headings based on the two kinds of security. The France comparison moved into the new comparison section.</li>
@@ -89,7 +89,7 @@ footer{margin-top:64px;font-size:14px;color:#6b6b6b}
 <h4>Conclusion</h4>
 <p>The argument over Russia’s effectiveness is partly an argument over definitions. When junta officials cite a defeated coup as proof that Russian help works, and Western analysts cite rising attack numbers as proof that it fails, both are describing real outcomes, but they are answering different questions. How much, then, has Russia’s military partnership improved security in the Sahel? For the juntas, a great deal. For the people living under them, it has done very little. Jihadist violence has reached record levels, Mali has lost its north, and Russian forces have been tied to abuses that help armed groups recruit and that now spill across Mali’s border into Mauritania. This assessment has limits. The juntas restrict independent journalism, so much of the available reporting comes from Western governments, human rights groups, and think tanks, and the comparison cases differ from the AES in important ways. Still, sources with different perspectives reach the same conclusion.</p>
 <p>The Sahel case has implications for the rest of Africa. African governments often see Russian security help as a way to get protection without surrendering control to foreign partners (Bielaus, 2025), and for rulers mainly worried about coups, that offer is attractive. Spearin’s (2024) finding that Wagner helped entrench authoritarian rule in the Central African Republic as well as Mali suggests the Sahel pattern reflects how the model is designed to work. A government that signs on is buying protection for those in power, at a high financial and human cost, with little guarantee of safety for its citizens. As the juntas grow more dependent on Russia and Russia’s capacity grows more strained, the gap between regime security and human security may become impossible to sustain. The soldiers who stormed Air Base 101 in Niamey may not be the last to say so.</p>
-<details>
+<details id="references">
 <summary>References (22)</summary>
 <div class="refs">
 <p>Africa Defense Forum. (2026, June 16). <i>Africa Corps shifts tactics in Mali</i>. <a href="https://adf-magazine.com/2026/06/africa-corps-shifts-tactics-in-mali/">https://adf-magazine.com/2026/06/africa-corps-shifts-tactics-in-mali/</a></p>
@@ -122,7 +122,7 @@ footer{margin-top:64px;font-size:14px;color:#6b6b6b}
 
 <p>These are three assignments from the semester, each with a note on what it shows about how I work. The originals are copied the way I first wrote them.</p>
 
-<div class="entry">
+<div class="entry" id="outline">
 <h3>Draft 1: introduction and outline for Project 1</h3>
 <p class="meta"><em>September 2026</em></p>
 <p>This was my first real try at Project 1, just an intro paragraph and a bullet outline. Each bullet says what topic the paragraph covers (“Explain the case against,” “Weighing two sides”) but not what it’s going to argue, so when I actually sat down to write, I didn’t know what each paragraph was supposed to prove, and I got stuck a lot. The intro also ends on a question I never answer, and Paragraph 3 lumps together “JNIM, Azawad, and other terror groups,” even though Azawad is a region, and the separatist group from there, the Azawad Liberation Front, wants something pretty different from what JNIM wants.</p>
@@ -143,7 +143,7 @@ footer{margin-top:64px;font-size:14px;color:#6b6b6b}
 </details>
 </div>
 
-<div class="entry">
+<div class="entry" id="bibliography">
 <h3>Annotated bibliography, first draft and final version</h3>
 <p class="meta"><em>September 2026</em></p>
 <p>Between my first draft (September 10) and the final version, I went from three sources to six. The first three, Duursma and Masuhr, Manfredi Firmian, and Pokalova, are mostly about what Russia wants out of Africa. The three I added, Ishiyama’s Afrobarometer study, Nsaibia’s ACLED report, and The Sentry’s investigation, look at what Russia’s presence actually did. I also started pointing out where my sources disagree. For example, Ishiyama found that Wagner deployments were linked to worse opinions of Russia, which cuts against Duursma and Masuhr’s point about Russia’s anti-colonial image.</p>
@@ -158,7 +158,7 @@ footer{margin-top:64px;font-size:14px;color:#6b6b6b}
 </details>
 </div>
 
-<div class="entry">
+<div class="entry" id="proposal">
 <h3>Project 2 proposal</h3>
 <p class="meta"><em>October 2026</em></p>
 <p>This is where I planned Project 2 before writing any of it. It picks two audiences, congressional staffers who cover Africa and college students who follow politics but don’t know much about the Sahel, and explains each genre choice based on where those people already get their information. The policy brief ended up following the bottom-line-first structure I described here pretty closely.</p>
@@ -182,13 +182,14 @@ footer{margin-top:64px;font-size:14px;color:#6b6b6b}
 
 <p>Project 2 took the essay’s main finding and turned it into a campaign for two audiences, congressional staffers who work on Africa and FSU students who follow politics but don’t know much about the Sahel.</p>
 
-<div class="entry">
+<div class="entry" id="brief">
 <h3>Policy brief: Security for Whom? Conditioning U.S. Re-engagement in the Sahel on Civilian Protection</h3>
 <p class="meta"><em>For staff of the House and Senate subcommittees on Africa, November 2026</em></p>
 <p>The brief’s bottom line is that Congress should use oversight tools it already has to make any renewed U.S. security support in the Sahel depend on civilian protection benchmarks and independent monitoring. It recommends attaching those benchmarks to Section 7008 waivers, applying Leahy vetting strictly, requiring quarterly reports on civilian casualties and displacement, and paying for independent monitoring. Writing it showed me how different the same research looks for a specialized reader, since the recommendation has to come first and everything after it is organized around decisions staffers can actually make.</p>
+<p class="links"><a href="sahel-policy-brief.pdf">Read the full brief</a> (PDF, 4 pages)</p>
 </div>
 
-<div class="entry">
+<div class="entry" id="carousel">
 <h3>Instagram carousel: “Russia says it secured the Sahel. Secured it for whom?”</h3>
 <p class="meta"><em>Ten slides with a caption and alt text, November 2026</em></p>
 <figure>
@@ -199,12 +200,14 @@ footer{margin-top:64px;font-size:14px;color:#6b6b6b}
 <figcaption>Slides 1 and 4 of the carousel.</figcaption>
 </figure>
 <p>The carousel walks through the argument in ten slides: how the juntas came to power, what Russia does for them, what is happening to civilians, why abuses end up helping the insurgents, how to spot spin from both Moscow and U.S. military outlets, and why it matters now that Washington is looking at going back in. I kept the colors to sand, near-black, and one red-orange accent, and put source tags on the slides plus a full source list at the end so people could check the numbers.</p>
+<p class="links"><a href="sahel-carousel.pdf">See all ten slides, plus the caption and alt text</a> (PDF)</p>
 </div>
 
-<div class="entry">
+<div class="entry" id="op-ed">
 <h3>Op-ed: When Russia says it “secured” the Sahel, ask: secured it for whom?</h3>
 <p class="meta"><em>Written for the Views section of the FSView &amp; Florida Flambeau, November 2026</em></p>
 <p>This is the student-facing piece. It starts with the night Russian troops helped save Niger’s government and an Africa Corps airstrike on a cattle market in Mali, then asks other Noles to question “security” claims, look at ACLED and Human Rights Watch themselves, and tell Florida’s senators that any U.S. return to the Sahel should come with protections for civilians.</p>
+<p class="links"><a href="sahel-op-ed.pdf">Read the full op-ed</a> (PDF, 3 pages)</p>
 </div>
 
 <h2 id="reflection">Reflection</h2>
